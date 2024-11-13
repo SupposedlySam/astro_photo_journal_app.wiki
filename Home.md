@@ -16,3 +16,4 @@ Definitions & Links
 - Orb Choice: <add definition here> <add link here>
 - Lunar Return: <add definition here> <add link here>
 - Solar Return: <add definition here> <add link here>
+- Ruler Ship: <add definition here> <add link here>
