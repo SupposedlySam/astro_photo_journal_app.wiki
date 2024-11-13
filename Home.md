@@ -1,6 +1,6 @@
 Welcome to the astro_photo_journal_app wiki!
 
-## Definitions & Links
+# Definitions & Links
 - Birth Chart: <add definition here> <add link here>
 - Transit: <add definition here> <add link here>
 - Signs: <add definition here> <add link here>
